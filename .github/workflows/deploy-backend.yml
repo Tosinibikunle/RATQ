@@ -1,0 +1,23 @@
+name: Deploy backend
+
+on:
+  push:
+    branches: [beta]
+    paths:
+      - 'payload-backend/**'
+  workflow_dispatch: {}
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to droplet
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.DEPLOY_HOST }}
+          username: ${{ secrets.DEPLOY_USER }}
+          key: ${{ secrets.DEPLOY_SSH_KEY }}
+          # DEPLOY_SSH_KEY is a forced-command key (authorized_keys
+          # `command=`): the server ignores whatever is sent here and always
+          # runs /srv/ratq-repo/deploy-backend.sh instead.
+          script: /srv/ratq-repo/deploy-backend.sh
