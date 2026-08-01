@@ -176,4 +176,4 @@ The RATQ Community Platform represents a strategic leap forward for the Itqan ec
 4. **Content Seeding:** Begin mapping the existing RATQ repository into the platform's data structure.
 5. **Publisher Outreach:** Initiate early conversations with key content owners to secure launch-phase partnerships.
 
-This document serves as the authoritative guide for non-technical stakeholders. Technical architecture, development workflows, and operational procedures are detailed in the companion `CTO_ROADMAP.md` and `SOPS.md` documents.
+This document serves as the authoritative guide for non-technical stakeholders. Technical architecture, development workflows, and operational procedures are detailed in the companion CTO_ROADMAP.md](./CTO_ROADMAP.md) and [SOPS.md](./SOPS.md) documents.
